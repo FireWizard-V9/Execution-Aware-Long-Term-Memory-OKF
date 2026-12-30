@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Execution Memory Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">EM</div>
+      <div>
+        <h1>Execution Memory Lab</h1>
+        <p>Agents that learn from how their work went, stored as OKF memory</p>
+      </div>
+    </div>
+    <div class="status" id="status"></div>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <button data-tab="proof" class="active">Proof</button>
+    <button data-tab="chat">Conversation</button>
+    <button data-tab="run">Run &amp; watch</button>
+    <button data-tab="bundle">Memory bundle</button>
+    <button data-tab="history">Run history</button>
+    <button data-tab="guide">How it works</button>
+  </nav>
+
+  <main>
+    <section id="tab-proof" class="tab active"></section>
+    <section id="tab-chat" class="tab"></section>
+    <section id="tab-run" class="tab"></section>
+    <section id="tab-bundle" class="tab"></section>
+    <section id="tab-history" class="tab"></section>
+    <section id="tab-guide" class="tab"></section>
+  </main>
+
+  <div id="toasts"></div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

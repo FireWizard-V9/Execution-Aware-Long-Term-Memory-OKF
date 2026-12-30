@@ -1,0 +1,8 @@
+.env
+data/
+output/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+graphify-out/

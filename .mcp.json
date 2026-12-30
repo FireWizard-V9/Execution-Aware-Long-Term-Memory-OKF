@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "graphiq": {
+      "command": "node",
+      "args": [
+        "/Users/sahil_phatangare/.vscode/extensions/psl.pslgraphiq-vscode-1.7.5/out/mcp/server.js",
+        "/Users/sahil_phatangare/Documents/execution_memory"
+      ]
+    }
+  }
+}

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 810" width="1000" height="810" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0B2A4A"/>
+    </marker>
+    <marker id="arrowO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#F26B21"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="810" fill="#FFFFFF"/>
+
+  <!-- Row 1: agent execution -->
+  <rect x="20" y="20" width="660" height="96" rx="10" fill="#0B2A4A"/>
+  <text x="350" y="60" text-anchor="middle" font-size="27" font-weight="700" fill="#FFFFFF">Agent Execution</text>
+  <text x="350" y="94" text-anchor="middle" font-size="18" fill="#D6E2F0">Conversations · Tool calls · Decisions · Errors · Outcomes</text>
+  <line x1="350" y1="116" x2="350" y2="146" stroke="#0B2A4A" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Row 2: extraction layers -->
+  <rect x="20" y="150" width="660" height="170" rx="10" fill="#F4F6F9" stroke="#C9D3DF" stroke-width="1.5"/>
+  <text x="36" y="180" font-size="20" font-weight="700" fill="#0B2A4A">Memory Extraction</text>
+  <g text-anchor="middle">
+    <rect x="34" y="196" width="206" height="110" rx="8" fill="#FFFFFF" stroke="#F26B21" stroke-width="2"/>
+    <text x="137" y="230" font-size="19" font-weight="700" fill="#0B2A4A">1 · Event capture</text>
+    <text x="137" y="260" font-size="17" fill="#4A5868">During the run</text>
+    <text x="137" y="286" font-size="17" fill="#4A5868">Reasons recorded</text>
+    <rect x="247" y="196" width="206" height="110" rx="8" fill="#FFFFFF" stroke="#F26B21" stroke-width="2"/>
+    <text x="350" y="230" font-size="19" font-weight="700" fill="#0B2A4A">2 · Extraction</text>
+    <text x="350" y="260" font-size="17" fill="#4A5868">After key turns</text>
+    <text x="350" y="286" font-size="17" fill="#4A5868">Candidate memories</text>
+    <rect x="460" y="196" width="206" height="110" rx="8" fill="#FFFFFF" stroke="#F26B21" stroke-width="2"/>
+    <text x="563" y="230" font-size="19" font-weight="700" fill="#0B2A4A">3 · Consolidation</text>
+    <text x="563" y="260" font-size="17" fill="#4A5868">At session end</text>
+    <text x="563" y="286" font-size="17" fill="#4A5868">Merge · link · verify</text>
+  </g>
+  <line x1="350" y1="320" x2="350" y2="350" stroke="#0B2A4A" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Row 3: trust gate -->
+  <rect x="20" y="354" width="660" height="92" rx="10" fill="#FFF3EC" stroke="#F26B21" stroke-width="2"/>
+  <text x="350" y="390" text-anchor="middle" font-size="23" font-weight="700" fill="#0B2A4A">Validation &amp; Trust Gate</text>
+  <text x="350" y="422" text-anchor="middle" font-size="17" fill="#4A5868">Check evidence · Resolve conflicts · Add provenance · Assign tier</text>
+  <line x1="350" y1="446" x2="350" y2="476" stroke="#0B2A4A" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Row 4: OKF bundle -->
+  <rect x="20" y="480" width="660" height="216" rx="10" fill="#F4F6F9" stroke="#0B2A4A" stroke-width="2"/>
+  <text x="36" y="510" font-size="20" font-weight="700" fill="#0B2A4A">OKF Knowledge Bundle</text>
+  <text x="36" y="536" font-size="17" fill="#4A5868">Markdown + YAML frontmatter · portable · version-controlled</text>
+  <g text-anchor="middle">
+    <rect x="34" y="552" width="152" height="130" rx="8" fill="#FFFFFF" stroke="#C9D3DF" stroke-width="1.5"/>
+    <text x="110" y="584" font-size="19" font-weight="700" fill="#0B2A4A">Facts</text>
+    <text x="110" y="610" font-size="17" fill="#2F6FB2" font-family="Menlo, Consolas, monospace">fact.*</text>
+    <text x="110" y="638" font-size="17" fill="#4A5868">Rules and</text>
+    <text x="110" y="662" font-size="17" fill="#4A5868">constraints</text>
+    <rect x="196" y="552" width="152" height="130" rx="8" fill="#FFFFFF" stroke="#C9D3DF" stroke-width="1.5"/>
+    <text x="272" y="584" font-size="19" font-weight="700" fill="#0B2A4A">Decisions</text>
+    <text x="272" y="610" font-size="17" fill="#2F6FB2" font-family="Menlo, Consolas, monospace">dec.*</text>
+    <text x="272" y="638" font-size="17" fill="#4A5868">Choice and</text>
+    <text x="272" y="662" font-size="17" fill="#4A5868">rationale</text>
+    <rect x="358" y="552" width="152" height="130" rx="8" fill="#FFFFFF" stroke="#C9D3DF" stroke-width="1.5"/>
+    <text x="434" y="584" font-size="19" font-weight="700" fill="#0B2A4A">Episodes</text>
+    <text x="434" y="610" font-size="17" fill="#2F6FB2" font-family="Menlo, Consolas, monospace">ep.*</text>
+    <text x="434" y="638" font-size="17" fill="#4A5868">Actions and</text>
+    <text x="434" y="662" font-size="17" fill="#4A5868">results</text>
+    <rect x="520" y="552" width="146" height="130" rx="8" fill="#FFFFFF" stroke="#C9D3DF" stroke-width="1.5"/>
+    <text x="593" y="584" font-size="19" font-weight="700" fill="#0B2A4A">Strategies</text>
+    <text x="593" y="610" font-size="17" fill="#2F6FB2" font-family="Menlo, Consolas, monospace">strat.*</text>
+    <text x="593" y="638" font-size="17" fill="#4A5868">Reusable</text>
+    <text x="593" y="662" font-size="17" fill="#4A5868">lessons</text>
+  </g>
+
+  <!-- Row 5: derived -->
+  <line x1="350" y1="696" x2="350" y2="724" stroke="#8A94A3" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="20" y="726" width="660" height="62" rx="10" fill="#FFFFFF" stroke="#8A94A3" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="350" y="764" text-anchor="middle" font-size="17" fill="#4A5868">Rebuilt from the bundle: search index · episode log</text>
+
+  <!-- Right column: trust tiers -->
+  <rect x="712" y="150" width="268" height="296" rx="10" fill="#FFFFFF" stroke="#C9D3DF" stroke-width="1.5"/>
+  <text x="730" y="184" font-size="21" font-weight="700" fill="#0B2A4A">Trust Tiers</text>
+  <g text-anchor="middle" font-size="18">
+    <rect x="730" y="202" width="232" height="44" rx="22" fill="#EEF0F3" stroke="#8A94A3" stroke-width="1.5"/>
+    <text x="846" y="230" fill="#4A5868">unverified</text>
+    <rect x="730" y="258" width="232" height="44" rx="22" fill="#E8F0FA" stroke="#2F6FB2" stroke-width="1.5"/>
+    <text x="846" y="286" fill="#2F6FB2">machine-confirmed</text>
+    <rect x="730" y="314" width="232" height="44" rx="22" fill="#E7F4EC" stroke="#2E8B57" stroke-width="1.5"/>
+    <text x="846" y="342" fill="#2E8B57">human-reviewed</text>
+  </g>
+  <text x="846" y="392" text-anchor="middle" font-size="17" fill="#4A5868">Agents propose memories.</text>
+  <text x="846" y="420" text-anchor="middle" font-size="17" font-weight="700" fill="#F26B21">Evidence promotes them.</text>
+
+  <!-- Right column: next agent run -->
+  <rect x="712" y="480" width="268" height="216" rx="10" fill="#0B2A4A"/>
+  <text x="846" y="514" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">Next Agent Run</text>
+  <g font-size="17" fill="#D6E2F0">
+    <text x="732" y="550">1  Retrieve, by trust</text>
+    <text x="732" y="580">2  Check scope</text>
+    <text x="732" y="610">3  Verify current state</text>
+    <text x="732" y="640">4  Act</text>
+    <text x="732" y="670">5  Feed outcome back</text>
+  </g>
+  <line x1="680" y1="588" x2="708" y2="588" stroke="#0B2A4A" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- feedback loop -->
+  <path d="M846,696 L846,796 L992,796 L992,68 L686,68" fill="none" stroke="#F26B21" stroke-width="2.5" marker-end="url(#arrowO)"/>
+  <text x="980" y="56" text-anchor="end" font-size="17" font-weight="600" fill="#F26B21">outcome feeds new traces</text>
+</svg>

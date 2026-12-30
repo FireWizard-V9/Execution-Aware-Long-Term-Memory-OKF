@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 770" width="1200" height="770" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0B2A4A"/>
+    </marker>
+    <marker id="arrowO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#F26B21"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="770" fill="#FFFFFF"/>
+
+  <!-- Row 1: agent execution -->
+  <rect x="40" y="30" width="820" height="90" rx="10" fill="#0B2A4A"/>
+  <text x="450" y="68" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">Agent Execution</text>
+  <text x="450" y="98" text-anchor="middle" font-size="15" fill="#D6E2F0">Multi-turn conversations · Tool calls · Decisions · Errors · Outcomes · Existing traces</text>
+  <line x1="450" y1="120" x2="450" y2="156" stroke="#0B2A4A" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Row 2: extraction layers -->
+  <rect x="40" y="160" width="820" height="135" rx="10" fill="#F4F6F9" stroke="#C9D3DF"/>
+  <text x="60" y="186" font-size="16" font-weight="700" fill="#0B2A4A">Memory Extraction</text>
+  <rect x="60" y="200" width="250" height="80" rx="8" fill="#FFFFFF" stroke="#F26B21" stroke-width="1.5"/>
+  <text x="185" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#0B2A4A">Layer 1 · Event Capture</text>
+  <text x="185" y="248" text-anchor="middle" font-size="13" fill="#4A5868">During execution</text>
+  <text x="185" y="267" text-anchor="middle" font-size="13" fill="#4A5868">Rationale at decision time</text>
+  <rect x="325" y="200" width="250" height="80" rx="8" fill="#FFFFFF" stroke="#F26B21" stroke-width="1.5"/>
+  <text x="450" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#0B2A4A">Layer 2 · Turn Extraction</text>
+  <text x="450" y="248" text-anchor="middle" font-size="13" fill="#4A5868">After meaningful turns</text>
+  <text x="450" y="267" text-anchor="middle" font-size="13" fill="#4A5868">Candidate memories</text>
+  <rect x="590" y="200" width="250" height="80" rx="8" fill="#FFFFFF" stroke="#F26B21" stroke-width="1.5"/>
+  <text x="715" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#0B2A4A">Layer 3 · Consolidation</text>
+  <text x="715" y="248" text-anchor="middle" font-size="13" fill="#4A5868">At session or task end</text>
+  <text x="715" y="267" text-anchor="middle" font-size="13" fill="#4A5868">Deduplicate · Link · Verify</text>
+  <line x1="450" y1="295" x2="450" y2="331" stroke="#0B2A4A" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Row 3: trust gate -->
+  <rect x="40" y="335" width="820" height="80" rx="10" fill="#FFF3EC" stroke="#F26B21" stroke-width="1.5"/>
+  <text x="450" y="368" text-anchor="middle" font-size="18" font-weight="700" fill="#0B2A4A">Validation &amp; Trust Gate</text>
+  <text x="450" y="395" text-anchor="middle" font-size="14" fill="#4A5868">Verify against evidence · Resolve contradictions · Attach provenance · Assign trust tier</text>
+  <line x1="450" y1="415" x2="450" y2="451" stroke="#0B2A4A" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Row 4: OKF bundle -->
+  <rect x="40" y="455" width="820" height="190" rx="10" fill="#F4F6F9" stroke="#0B2A4A" stroke-width="1.5"/>
+  <text x="60" y="483" font-size="16" font-weight="700" fill="#0B2A4A">OKF Knowledge Bundle</text>
+  <text x="250" y="483" font-size="14" fill="#4A5868">Markdown + YAML frontmatter + links · canonical, portable, version-controlled</text>
+  <g font-size="13" fill="#4A5868" text-anchor="middle">
+    <rect x="60" y="500" width="183" height="125" rx="8" fill="#FFFFFF" stroke="#C9D3DF"/>
+    <text x="151" y="530" font-size="15" font-weight="700" fill="#0B2A4A">Facts · fact.*</text>
+    <text x="151" y="558">Facts, rules,</text>
+    <text x="151" y="577">constraints</text>
+    <text x="151" y="605" font-size="11" fill="#2F6FB2">fact.analytics-db.…created-at-utc</text>
+    <rect x="258" y="500" width="183" height="125" rx="8" fill="#FFFFFF" stroke="#C9D3DF"/>
+    <text x="349" y="530" font-size="15" font-weight="700" fill="#0B2A4A">Decisions · dec.*</text>
+    <text x="349" y="558">Choice, rationale,</text>
+    <text x="349" y="577">alternatives, outcome</text>
+    <text x="349" y="605" font-size="11" fill="#2F6FB2">dec.analytics-db.…2026-12-22</text>
+    <rect x="456" y="500" width="183" height="125" rx="8" fill="#FFFFFF" stroke="#C9D3DF"/>
+    <text x="547" y="530" font-size="15" font-weight="700" fill="#0B2A4A">Episodes · ep.*</text>
+    <text x="547" y="558">Task, actions,</text>
+    <text x="547" y="577">measured result</text>
+    <text x="547" y="605" font-size="11" fill="#2F6FB2">ep.revenue-analytics.…4b71e9</text>
+    <rect x="654" y="500" width="186" height="125" rx="8" fill="#FFFFFF" stroke="#C9D3DF"/>
+    <text x="747" y="530" font-size="15" font-weight="700" fill="#0B2A4A">Strategies · strat.*</text>
+    <text x="747" y="558">Reusable lessons,</text>
+    <text x="747" y="577">promoted on evidence</text>
+    <text x="747" y="605" font-size="11" fill="#2F6FB2">strat.postgres.bulk-load-use-copy</text>
+  </g>
+
+  <!-- Row 5: derived -->
+  <rect x="40" y="670" width="820" height="60" rx="10" fill="#FFFFFF" stroke="#8A94A3" stroke-dasharray="6 5"/>
+  <text x="450" y="706" text-anchor="middle" font-size="14" fill="#4A5868">Derived and rebuildable from the bundle: search index · raw episode log</text>
+  <line x1="450" y1="645" x2="450" y2="668" stroke="#8A94A3" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <!-- Right column: trust tiers legend -->
+  <rect x="900" y="160" width="260" height="255" rx="10" fill="#FFFFFF" stroke="#C9D3DF"/>
+  <text x="920" y="190" font-size="16" font-weight="700" fill="#0B2A4A">Trust Tiers</text>
+  <rect x="920" y="208" width="220" height="38" rx="19" fill="#EEF0F3" stroke="#8A94A3"/>
+  <text x="1030" y="232" text-anchor="middle" font-size="14" fill="#4A5868">unverified</text>
+  <rect x="920" y="258" width="220" height="38" rx="19" fill="#E8F0FA" stroke="#2F6FB2"/>
+  <text x="1030" y="282" text-anchor="middle" font-size="14" fill="#2F6FB2">machine-confirmed</text>
+  <rect x="920" y="308" width="220" height="38" rx="19" fill="#E7F4EC" stroke="#2E8B57"/>
+  <text x="1030" y="332" text-anchor="middle" font-size="14" fill="#2E8B57">human-reviewed</text>
+  <text x="1030" y="376" text-anchor="middle" font-size="13" fill="#4A5868">Agents propose memories.</text>
+  <text x="1030" y="396" text-anchor="middle" font-size="13" font-weight="700" fill="#F26B21">Only evidence promotes them.</text>
+
+  <!-- Right column: future agent -->
+  <rect x="900" y="455" width="260" height="190" rx="10" fill="#0B2A4A"/>
+  <text x="1030" y="485" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">Future Agent Execution</text>
+  <g font-size="14" fill="#D6E2F0">
+    <text x="925" y="515">1  Retrieve, ranked by trust</text>
+    <text x="925" y="540">2  Check scope against task</text>
+    <text x="925" y="565">3  Verify the present state</text>
+    <text x="925" y="590">4  Act</text>
+    <text x="925" y="615">5  Feed the outcome back</text>
+  </g>
+  <line x1="860" y1="550" x2="896" y2="550" stroke="#0B2A4A" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- feedback loop -->
+  <path d="M1030,655 L1030,745 L1180,745 L1180,75 L864,75" fill="none" stroke="#F26B21" stroke-width="2" marker-end="url(#arrowO)"/>
+  <text x="1172" y="130" text-anchor="end" font-size="13" fill="#F26B21">new traces</text>
+</svg>

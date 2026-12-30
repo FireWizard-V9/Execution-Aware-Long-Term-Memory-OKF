@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 664" width="1260" height="664" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0B2A4A"/>
+    </marker>
+  </defs>
+  <rect width="1260" height="664" fill="#FFFFFF"/>
+
+  <!-- Panel A: scoped bundle layout -->
+  <rect x="30" y="30" width="440" height="604" rx="10" fill="#F4F6F9" stroke="#C9D3DF"/>
+  <text x="50" y="62" font-size="16" font-weight="700" fill="#0B2A4A">1 · Bundle Layout by Scope</text>
+  <g font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#0B2A4A" style="white-space:pre">
+    <text x="50" y="96" font-weight="700">northstar-retail/ <tspan font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="400" fill="#4A5868">(tenant bundle)</tspan></text>
+    <text x="50" y="116">├── <tspan fill="#F26B21" font-weight="700">index.md</tspan></text>
+    <text x="50" y="136">├── <tspan fill="#2E8B57" font-weight="700">org/</tspan></text>
+    <text x="50" y="156">│&#160;&#160;&#160;├── facts/<tspan fill="#2F6FB2">fact.analytics-db.fiscal-calendar.md</tspan></text>
+    <text x="50" y="176">│&#160;&#160;&#160;└── strategies/<tspan fill="#2F6FB2">strat.sql.validate-row-counts.md</tspan></text>
+    <text x="50" y="196">├── <tspan font-weight="700">projects/revenue-analytics/</tspan></text>
+    <text x="50" y="216">│&#160;&#160;&#160;├── <tspan fill="#F26B21">index.md</tspan></text>
+    <text x="50" y="236">│&#160;&#160;&#160;├── <tspan font-weight="700">facts/</tspan></text>
+    <text x="50" y="256">│&#160;&#160;&#160;│&#160;&#160;&#160;└── <tspan fill="#2F6FB2">fact.analytics-db.orders-created-at-utc.md</tspan></text>
+    <text x="50" y="276">│&#160;&#160;&#160;├── <tspan font-weight="700">decisions/</tspan></text>
+    <text x="50" y="296">│&#160;&#160;&#160;│&#160;&#160;&#160;└── <tspan fill="#2F6FB2">dec.analytics-db.bulk-load-copy.2026-12-22.md</tspan></text>
+    <text x="50" y="316">│&#160;&#160;&#160;├── <tspan font-weight="700">episodes/</tspan></text>
+    <text x="50" y="336">│&#160;&#160;&#160;│&#160;&#160;&#160;└── <tspan fill="#2F6FB2">ep.revenue-analytics.2026-12-22.sess-4b71e9.md</tspan></text>
+    <text x="50" y="356">│&#160;&#160;&#160;└── <tspan font-weight="700">strategies/</tspan></text>
+    <text x="50" y="376">│&#160;&#160;&#160;&#160;&#160;&#160;&#160;└── <tspan fill="#2F6FB2">strat.postgres.bulk-load-use-copy.md</tspan></text>
+    <text x="50" y="396">├── <tspan fill="#2F6FB2" font-weight="700">agents/data-eng-agent/</tspan></text>
+    <text x="50" y="416">│&#160;&#160;&#160;└── strategies/<tspan fill="#2F6FB2">strat.streamlit.cache-aggregates.md</tspan></text>
+    <text x="50" y="436">└── <tspan fill="#8A94A3" font-weight="700">users/usr-10482/</tspan> <tspan font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#8A94A3">(private)</tspan></text>
+    <text x="50" y="456">&#160;&#160;&#160;&#160;└── preferences/<tspan fill="#2F6FB2">pref.usr-10482.plotly-charts.md</tspan></text>
+  </g>
+  <line x1="50" y1="478" x2="450" y2="478" stroke="#C9D3DF"/>
+  <text x="50" y="500" font-size="13" font-weight="700" fill="#0B2A4A">ID pattern = file name</text>
+  <text x="50" y="521" font-family="Menlo, Consolas, monospace" font-size="12" fill="#F26B21">{type}.{system}.{subject}[.{date}][.{session}]</text>
+  <text x="50" y="541" font-size="12.5" fill="#4A5868">type: fact · dec · ep · strat · pref</text>
+  <text x="50" y="566" font-size="12.5" fill="#4A5868"><tspan font-weight="700" fill="#0B2A4A">Tenant</tspan> bundle, isolated · <tspan font-weight="700" fill="#2E8B57">org/</tspan> shared · <tspan font-weight="700" fill="#0B2A4A">projects/</tspan> per system</text>
+  <text x="50" y="585" font-size="12.5" fill="#4A5868"><tspan font-weight="700" fill="#2F6FB2">agents/</tspan> per role · <tspan font-weight="700" fill="#8A94A3">users/</tspan> private to one user</text>
+  <text x="50" y="609" font-size="12.5" fill="#F26B21">Sessions and turns are provenance in frontmatter, not folders.</text>
+
+  <!-- Panel B: index.md -->
+  <rect x="490" y="30" width="380" height="604" rx="10" fill="#FFFFFF" stroke="#C9D3DF"/>
+  <text x="510" y="62" font-size="16" font-weight="700" fill="#0B2A4A">2 · index.md, the Entry Point</text>
+  <rect x="510" y="78" width="340" height="536" rx="6" fill="#0B2A4A"/>
+  <g font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#D6E2F0" style="white-space:pre">
+    <text x="524" y="102" fill="#8FA6BF">---</text>
+    <text x="524" y="120"><tspan fill="#F7A26B">type:</tspan> index</text>
+    <text x="524" y="138"><tspan fill="#F7A26B">tenant:</tspan> northstar-retail</text>
+    <text x="524" y="156"><tspan fill="#F7A26B">scope:</tspan> projects/revenue-analytics</text>
+    <text x="524" y="174"><tspan fill="#F7A26B">inherits:</tspan> [org, agents/data-eng-agent]</text>
+    <text x="524" y="192"><tspan fill="#F7A26B">updated:</tspan> 2026-12-22T16:40:00Z</text>
+    <text x="524" y="210" fill="#8FA6BF">---</text>
+    <text x="524" y="236" font-weight="700" fill="#FFFFFF"># Facts</text>
+    <text x="524" y="255">- fact.analytics-db.orders-created-at-utc</text>
+    <text x="524" y="272" fill="#7FB3E8">&#160;&#160;machine-confirmed · timezone, revenue</text>
+    <text x="524" y="298" font-weight="700" fill="#FFFFFF"># Decisions</text>
+    <text x="524" y="317">- dec.analytics-db.bulk-load-copy.2026-12-22</text>
+    <text x="524" y="334" fill="#7FB3E8">&#160;&#160;stable · human-reviewed</text>
+    <text x="524" y="360" font-weight="700" fill="#FFFFFF"># Episodes</text>
+    <text x="524" y="379">- ep.revenue-analytics.2026-12-22.sess-4b71e9</text>
+    <text x="524" y="405" font-weight="700" fill="#FFFFFF"># Strategies</text>
+    <text x="524" y="424">- strat.postgres.bulk-load-use-copy</text>
+    <text x="524" y="441" fill="#B8C2CE">&#160;&#160;unverified · 1 supporting episode</text>
+    <text x="524" y="467" font-weight="700" fill="#FFFFFF"># Inherited</text>
+    <text x="524" y="486">- org: strat.sql.validate-row-counts</text>
+    <text x="524" y="503" fill="#7FD1A3">&#160;&#160;human-reviewed</text>
+    <text x="524" y="522">- agent: strat.streamlit.cache-aggregates</text>
+    <text x="524" y="539" fill="#7FB3E8">&#160;&#160;machine-confirmed</text>
+  </g>
+
+  <!-- Panel C: concept links -->
+  <rect x="890" y="30" width="340" height="604" rx="10" fill="#F4F6F9" stroke="#C9D3DF"/>
+  <text x="910" y="62" font-size="16" font-weight="700" fill="#0B2A4A">3 · Concepts Link Together</text>
+
+  <rect x="985" y="130" width="150" height="50" rx="8" fill="#FFFFFF" stroke="#0B2A4A" stroke-width="1.5"/>
+  <text x="1060" y="152" text-anchor="middle" font-size="14" font-weight="700" fill="#0B2A4A">ep.*</text>
+  <text x="1060" y="169" text-anchor="middle" font-size="11" fill="#4A5868">sess-4b71e9</text>
+
+  <rect x="905" y="260" width="145" height="50" rx="8" fill="#FFFFFF" stroke="#0B2A4A" stroke-width="1.5"/>
+  <text x="977" y="282" text-anchor="middle" font-size="14" font-weight="700" fill="#0B2A4A">dec.*</text>
+  <text x="977" y="299" text-anchor="middle" font-size="11" fill="#4A5868">bulk-load-copy</text>
+
+  <rect x="1070" y="260" width="145" height="50" rx="8" fill="#FFFFFF" stroke="#0B2A4A" stroke-width="1.5"/>
+  <text x="1142" y="282" text-anchor="middle" font-size="14" font-weight="700" fill="#0B2A4A">fact.*</text>
+  <text x="1142" y="299" text-anchor="middle" font-size="11" fill="#4A5868">orders-created-at-utc</text>
+
+  <rect x="985" y="390" width="150" height="50" rx="8" fill="#EEF0F3" stroke="#8A94A3" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="1060" y="412" text-anchor="middle" font-size="14" font-weight="700" fill="#0B2A4A">strat.*</text>
+  <text x="1060" y="429" text-anchor="middle" font-size="11" fill="#4A5868">bulk-load-use-copy</text>
+
+  <line x1="1035" y1="180" x2="985" y2="256" stroke="#0B2A4A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="950" y="222" font-size="11" fill="#4A5868">contains</text>
+  <line x1="1085" y1="180" x2="1135" y2="256" stroke="#0B2A4A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="1122" y="222" font-size="11" fill="#4A5868">observed</text>
+  <line x1="977" y1="310" x2="1030" y2="386" stroke="#F26B21" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="1012" y="350" font-size="11" fill="#F26B21">evidence for</text>
+
+  <text x="1060" y="482" text-anchor="middle" font-size="12" fill="#4A5868">Links are IDs in frontmatter</text>
+  <text x="1060" y="500" text-anchor="middle" font-size="12" fill="#4A5868">(related, entities) and Markdown links,</text>
+  <text x="1060" y="518" text-anchor="middle" font-size="12" fill="#4A5868">so the bundle is also a graph.</text>
+</svg>

@@ -1,0 +1,14 @@
+[project]
+name = "execution-memory"
+version = "0.1.0"
+description = "Demo of execution-aware long-term memory for AI agents, stored as an OKF bundle"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+extend-exclude = [".venv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
